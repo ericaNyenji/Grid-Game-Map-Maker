@@ -64,5 +64,5 @@ If you want to inspect behavior, open script.js — game state, input handlers a
 
 
 ## Author
-0xironclad — https://github.com/0xironclad
+Erica Nyenji — https://github.com/ericaNyenji/
 
